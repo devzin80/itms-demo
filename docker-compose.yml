@@ -1,0 +1,22 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6.0
+    restart: unless-stopped
+    volumes:
+      - itam_mongo_data:/data/db
+    ports:
+      - "27017:27017"
+  app:
+    build: .
+    environment:
+      - MONGODB_URI=mongodb://mongo:27017/itam_demo
+      - NEXT_PUBLIC_APP_NAME=ITAM Demo (Docker)
+      - NODE_ENV=production
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongo
+volumes:
+  itam_mongo_data:
+    driver: local

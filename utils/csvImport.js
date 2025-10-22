@@ -1,0 +1,3 @@
+import { parse } from 'csv-parse/sync';
+export function parseCsvBuffer(buffer){ const text = buffer.toString('utf8'); return parse(text,{ columns:true, skip_empty_lines:true }); }
+export function mapRowToAsset(row){ return { name: row.Name||row.name||'Unnamed', category: row.Category||row.category, model: row.Model||row.model, serialNumber: row.Serial||row.serial||row.serialNumber, location: row.Location||row.location, status: row.Status||row.status||'In Stock', purchaseDate: row.PurchaseDate? new Date(row.PurchaseDate): undefined, warrantyEnd: row.WarrantyEnd? new Date(row.WarrantyEnd): undefined, cost: row.Cost? parseFloat(row.Cost): undefined }; }

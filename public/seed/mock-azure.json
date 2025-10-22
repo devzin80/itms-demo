@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "department": "IT",
+      "role": "Engineer",
+      "azureAdId": "u-1"
+    },
+    {
+      "name": "Bob Khan",
+      "email": "bob@example.com",
+      "department": "Warehouse",
+      "role": "Manager",
+      "azureAdId": "u-2"
+    }
+  ],
+  "devices": [
+    {
+      "name": "Alice's Laptop",
+      "serialNumber": "SN-A1",
+      "model": "Dell XPS",
+      "category": "Laptop",
+      "qrCode": "ASSET-AAA1",
+      "image": "/images/sample1.png"
+    },
+    {
+      "name": "Warehouse Tablet",
+      "serialNumber": "SN-W1",
+      "model": "Samsung Tab",
+      "category": "Tablet",
+      "qrCode": "ASSET-BBB2",
+      "image": "/images/sample2.png"
+    }
+  ]
+}
